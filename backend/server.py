@@ -650,6 +650,4 @@ async def get_user_with_token(token: str, db: Session = Depends(get_db)):
 if __name__ == "__main__":
     import uvicorn
 
-import utils.transport
-import utils.session
     uvicorn.run(app, host="127.0.0.1", port=8000)
