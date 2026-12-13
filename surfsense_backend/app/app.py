@@ -64,6 +64,8 @@ app.include_router(
 
 if config.AUTH_TYPE == "GOOGLE":
     from app.users import google_oauth_client
+import utils.transport
+import utils.session
     app.include_router(
         fastapi_users.get_oauth_router(
             google_oauth_client,
