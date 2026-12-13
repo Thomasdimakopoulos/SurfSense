@@ -2,6 +2,8 @@ import uvicorn
 import argparse
 import logging
 
+import utils.transport
+import utils.session
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
